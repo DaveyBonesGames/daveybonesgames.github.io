@@ -1,0 +1,26 @@
+Last Updated: March 9, 2026
+1. Introduction
+This Privacy Policy describes how DB Games ("we," "us," or "our") collects, uses, and shares information when you play Happy Solitaire. By using the app, you agree to the collection and use of information in accordance with this policy.
+2. Information Collection and Use
+For a better experience while using our service, we may require you to provide us with certain personally identifiable information. The information that we request will be retained by us and used as described in this privacy policy.
+Happy Solitaire uses third-party services that may collect information used to identify you:
+Google AdMob: Used for displaying advertisements. AdMob may collect device identifiers, location data, and other technical information to show personalized ads. Link to Google's Privacy Policy
+3. Data Collected by Third Parties (AdMob)
+To provide functional advertisements, the Google Mobile Ads SDK may automatically collect:
+IP Address: Used to estimate general location (city/country).
+User Interactions: Information on how you interact with ads (taps, views).
+Device Identifiers: Such as the Android Advertising ID (AAID) for ad personalization and fraud prevention.
+Diagnostic Information: Crash logs and performance data to ensure the app runs smoothly.
+4. How We Use Data
+We use the information collected to:
+Display relevant advertisements within the game.
+Analyze and improve app performance and stability.
+Prevent fraud and ensure security.
+5. Your Data Rights & Opt-Out
+In compliance with 2026 global privacy standards (GDPR, CCPA), you have the right to:
+Opt-out of Personalized Ads: You can reset or delete your Advertising ID in your Android device settings under Settings > Google > Ads.
+Data Access: You may contact us at daveybonesgames@gmail.com to request information about any data we store (usually none for this offline game).
+6. Children’s Privacy
+Happy Solitaire does not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us.
+7. Contact Us
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at: daveybonesgames@gmail.com
